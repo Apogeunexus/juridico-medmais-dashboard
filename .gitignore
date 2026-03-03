@@ -5,3 +5,4 @@ dist/
 .claude/
 analyze.cjs
 debug.cjs
+.vercel
