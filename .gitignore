@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+.claude/
+analyze.cjs
+debug.cjs
+.vercel
